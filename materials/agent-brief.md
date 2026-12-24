@@ -78,7 +78,7 @@ paragraph, or drop a component to fit.
   5,172; Humlum and Vestergaard 3% time savings, effects above 1% ruled out), never mix the NBER
   34% with the QJE citation, and never quote any deflection or hallucination rate.
 - Citations in the exact form of the map's appendix; anything marked reported is "reported".
-- NEVER "draw" or "draws"; say the mechanism. Default to the English word; any Chinese term
+- Describe chance in plain words; say the mechanism. Default to the English word; any Chinese term
   carries its English in brackets.
 - **Tidewell Freight is CONSTRUCTED**: say so on the page (masthead .sub and wherever its numbers
   appear). No real company, no real incident, no real employer.
